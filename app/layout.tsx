@@ -17,7 +17,7 @@ const kanit = Kanit({
 });
 
 export const metadata: Metadata = {
-  title: "PromptFun - Dental Pre-Screening & Digital Dental Passport",
+  title: "FINTOOTH",
   description: "ระบบคัดกรองทันตกรรมเบื้องต้นและพาสปอร์ตฟันดิจิทัล พร้อมระบบแจ้งเตือนตรวจสุขภาพฟันทุก 6 เดือน และปรึกษาทันตแพทย์ออนไลน์",
 };
 
