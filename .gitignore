@@ -29,9 +29,6 @@ yarn-error.log*
 .env*.local
 .env
 
-#supabase
-lib/supabase.ts
-
 # vercel
 .vercel
 
