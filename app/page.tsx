@@ -72,13 +72,17 @@ export default function HomePage() {
             </span>
           </div>
 
-          <div className="flex items-center justify-center space-x-6 text-[11px] text-slate-500 font-medium py-1">
+          <div className="flex items-center justify-center space-x-5 text-[11px] text-slate-500 font-medium py-1">
             <div className="flex items-center space-x-1.5">
-              <span className="w-2.5 h-2.5 rounded-sm bg-primary" />
+              <span className="w-2.5 h-2.5 rounded-sm bg-mono-50 border border-mono-300" />
+              <span>Healthy</span>
+            </div>
+            <div className="flex items-center space-x-1.5">
+              <span className="w-2.5 h-2.5 rounded-sm bg-mono-400" />
               <span>Has treatment before</span>
             </div>
             <div className="flex items-center space-x-1.5">
-              <span className="w-2.5 h-2.5 rounded-sm bg-amber-400" />
+              <span className="w-2.5 h-2.5 rounded-sm bg-mono-800" />
               <span>Recomended to be treated</span>
             </div>
           </div>
@@ -88,7 +92,7 @@ export default function HomePage() {
           </div>
 
           <div className="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] text-slate-400">
-            <span>คลิกที่ซี่ฟันเพื่อเปิดดูประวัติและบันทึกรายงานอาการ</span>
+            <span>ทำตามขั้น 1–3 เพื่อปรับโมเดลและรายงานอาการ หรือเปิดแท็บ ประวัติ เพื่อดูรายซี่</span>
             <span className="font-mono text-slate-300">FDI Two-Digit Standard</span>
           </div>
         </div>
@@ -105,7 +109,7 @@ export default function HomePage() {
                 เลือกซี่ฟันบนแผนผังเพื่อดูประวัติ
               </h3>
               <p className="text-xs text-slate-400 leading-relaxed max-w-xs mx-auto">
-                คลิกซี่ฟันใดก็ได้บนแผนผังด้านซ้ายเพื่อดูรายละเอียดประวัติการรักษา ยาที่ใช้ และบันทึกรายงานอาการปวด
+                เปิดแท็บ ประวัติ บนแผนผัง แล้วแตะซี่ฟันใดก็ได้เพื่อดูประวัติการรักษา ยาที่ใช้ และบันทึกรายงานอาการปวด
               </p>
             </div>
           )}
