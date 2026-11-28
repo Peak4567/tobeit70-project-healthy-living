@@ -9,9 +9,6 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
   faTriangleExclamation,
   faTooth,
-  faShieldHeart,
-  faCircleCheck,
-  faClock,
 } from "@fortawesome/free-solid-svg-icons";
 
 export default function HomePage() {
@@ -21,7 +18,6 @@ export default function HomePage() {
     treatmentRecords,
     selectedTooth,
     currentUser,
-    checkUpState,
   } = useApp();
 
   const currentCategoryRecords = treatmentRecords.filter(
@@ -30,70 +26,7 @@ export default function HomePage() {
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 py-4 sm:py-6 pb-24 space-y-6">
-      <div className="hidden lg:grid grid-cols-3 gap-4">
-        <div className="bg-white rounded-xl border border-slate-200/90 p-4 shadow-card flex items-center justify-between">
-          <div className="space-y-1">
-            <span className="text-[11px] font-medium text-slate-400 uppercase tracking-wider block">
-              สถานะผู้ถือพาสปอร์ต
-            </span>
-            <h2 className="text-sm font-bold text-slate-800 truncate">
-              {currentUser?.name || "ผู้รับบริการ"}
-            </h2>
-            <div className="flex items-center space-x-1.5 text-[11px] font-medium text-slate-500">
-              <span className="w-2 h-2 rounded-full bg-emerald-500" />
-              <span>บันทึกสุขภาพฟันเป็นปัจจุบัน</span>
-            </div>
-          </div>
-          {currentUser?.avatar && (
-            <img
-              src={currentUser.avatar}
-              alt={currentUser.name}
-              className="w-12 h-12 rounded-xl object-cover ring-2 ring-primary/20 shrink-0"
-            />
-          )}
-        </div>
-
-        <div className="bg-white rounded-xl border border-slate-200/90 p-4 shadow-card flex items-center justify-between">
-          <div className="space-y-1">
-            <span className="text-[11px] font-medium text-slate-400 uppercase tracking-wider block">
-              สิทธิ์ทันตกรรมประกันสังคม
-            </span>
-            <div className="flex items-baseline space-x-1.5">
-              <span className="text-xl font-bold text-emerald-600 font-mono">
-                ฿{currentUser?.socialSecurityBenefitRemaining || 900}
-              </span>
-              <span className="text-xs text-slate-400">/ 900 บาทปีนี้</span>
-            </div>
-            <p className="text-[11px] text-slate-500 flex items-center space-x-1">
-              <FontAwesomeIcon icon={faShieldHeart} className="w-3 h-3 text-emerald-500 mr-1" />
-              <span>ไม่ต้องสำรองจ่ายที่คลินิกคู่สัญญา</span>
-            </p>
-          </div>
-          <div className="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-500 flex items-center justify-center shrink-0">
-            <FontAwesomeIcon icon={faCircleCheck} className="w-5 h-5" />
-          </div>
-        </div>
-
-        <div className="bg-white rounded-xl border border-slate-200/90 p-4 shadow-card flex items-center justify-between">
-          <div className="space-y-1">
-            <span className="text-[11px] font-medium text-slate-400 uppercase tracking-wider block">
-              รอบตรวจฟันประจำ 6 เดือน
-            </span>
-            <div className="flex items-baseline space-x-1.5">
-              <span className="text-xl font-bold text-primary font-mono">
-                {checkUpState.daysRemaining}
-              </span>
-              <span className="text-xs text-slate-500 font-medium">วันคงเหลือ</span>
-            </div>
-            <p className="text-[11px] text-slate-400">
-              ครบกำหนด: <span className="font-medium text-slate-700">{checkUpState.nextCheckUpDate}</span>
-            </p>
-          </div>
-          <div className="w-12 h-12 rounded-xl bg-primary-light text-primary flex items-center justify-center shrink-0">
-            <FontAwesomeIcon icon={faClock} className="w-5 h-5" />
-          </div>
-        </div>
-      </div>
+      <CheckUpReminderCard featured />
 
       {currentUser?.allergies && currentUser.allergies.length > 0 && (
         <div className="p-3 bg-rose-50 border border-rose-200/80 rounded-xl flex items-center justify-between text-xs text-rose-800">
@@ -176,8 +109,6 @@ export default function HomePage() {
               </p>
             </div>
           )}
-
-          <CheckUpReminderCard />
         </div>
       </div>
     </div>
