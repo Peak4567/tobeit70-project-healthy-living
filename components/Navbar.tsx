@@ -36,7 +36,7 @@ export const Navbar: React.FC = () => {
             <div className="flex flex-col">
               <div className="flex items-center space-x-1.5">
                 <span className="font-bold text-xl sm:text-2xl tracking-tight text-slate-800 group-hover:text-primary transition-colors">
-                  PROMPT<span className="text-primary font-bold">FUN</span>
+                  FIN<span className="text-primary font-bold">TOOTH</span>
                 </span>
                 <span className="px-1.5 py-0.5 text-[9px] font-semibold uppercase tracking-wider bg-slate-900 text-white rounded-md shadow-xs">
                   PASSPORT
