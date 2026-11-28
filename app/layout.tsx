@@ -18,7 +18,7 @@ const kanit = Kanit({
 
 export const metadata: Metadata = {
   title: "FINTOOTH",
-  description: "ระบบคัดกรองทันตกรรมเบื้องต้นและพาสปอร์ตฟันดิจิทัล พร้อมระบบแจ้งเตือนตรวจสุขภาพฟันทุก 6 เดือน และปรึกษาทันตแพทย์ออนไลน์",
+  description: "ถ้าคุณใช้เราคุณจะ Fintooth",
 };
 
 export default function RootLayout({
