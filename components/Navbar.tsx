@@ -42,7 +42,7 @@ export const Navbar: React.FC = () => {
                   PASSPORT
                 </span>
               </div>
-              <span className="text-[10px] font-medium text-slate-400 tracking-wider uppercase hidden sm:inline -mt-0.5">
+               <span className="text-[10px] font-medium text-slate-400 tracking-wider uppercase hidden sm:inline -mt-0.5">
                 Dental Screening & Intelligence
               </span>
             </div>

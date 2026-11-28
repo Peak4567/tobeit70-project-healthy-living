@@ -27,6 +27,10 @@ yarn-error.log*
 
 # local env files
 .env*.local
+.env
+
+#supabase
+lib/supabase.ts
 
 # vercel
 .vercel
